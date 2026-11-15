@@ -4,6 +4,8 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Md Imranul Haque — Software Engineer</title>
+<meta name="description" content="Md Imranul Haque is a software engineer in Dhaka, Bangladesh, building full-stack and AI-powered enterprise applications with .NET, Angular, and React."/>
+<meta name="theme-color" content="#0c0c0f"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 :root {
@@ -13,7 +15,7 @@
   --border:   rgba(255,255,255,0.07);
   --border2:  rgba(255,255,255,0.12);
   --text:     #e8e6e0;
-  --muted:    #7a7870;
+  --muted:    #aaa79f;
   --accent:   #c9a96e;
   --accent2:  #e8c98a;
   --red:      #c0392b;
@@ -286,11 +288,6 @@ body::before {
   width: 6px; height: 6px;
   background: var(--accent);
   border-radius: 50%;
-  animation: pulse-dot 2s infinite;
-}
-@keyframes pulse-dot {
-  0%,100%{ opacity:1; transform:scale(1); }
-  50%{ opacity:0.4; transform:scale(0.7); }
 }
 .exp-company {
   font-family: 'Cormorant Garamond', serif;
@@ -457,6 +454,14 @@ body::before {
   margin-bottom: 0.6rem;
   letter-spacing: 0.3px;
 }
+.proj-year {
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
 .proj-desc {
   font-size: 0.88rem;
   color: var(--muted);
@@ -505,14 +510,29 @@ body::before {
 
 /* ── EDUCATION ── */
 .edu-block {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-direction: column;
   gap: 1px;
   background: var(--border);
 }
-.edu-main {
+.edu-entry {
   background: var(--surface);
-  padding: 3rem;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 2rem;
+  padding: 2.25rem 2.5rem;
+}
+.edu-entry-period,
+.edu-entry-status {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.edu-entry-period { color: var(--accent); }
+.edu-entry-status {
+  color: var(--muted);
+  margin-top: 0.6rem;
 }
 .edu-uni {
   font-family: 'Cormorant Garamond', serif;
@@ -525,63 +545,61 @@ body::before {
 .edu-degree {
   font-family: 'DM Mono', monospace;
   font-size: 0.65rem;
-  color: var(--muted);
+  color: var(--accent);
   letter-spacing: 2px;
   text-transform: uppercase;
-  margin-bottom: 2rem;
+  margin: 0.5rem 0 0;
 }
-.edu-cgpa-label {
-  font-family: 'DM Mono', monospace;
-  font-size: 0.6rem;
+.edu-research-focus,
+.edu-research-interests {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+.edu-research-focus h4 {
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+.edu-research-focus p,
+.edu-research-interests p {
   color: var(--muted);
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 0.3rem;
+  font-size: 0.92rem;
+  line-height: 1.7;
 }
-.edu-cgpa {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 5rem;
-  font-weight: 300;
+.edu-research-label {
   color: var(--accent);
-  line-height: 1;
-}
-.edu-graph {
-  margin-top: 2.5rem;
-  border: 1px solid rgba(255,255,255,0.06);
-}
-.edu-graph img {
-  width: 100%;
-  display: block;
-}
-.edu-cgpa-note {
   font-family: 'DM Mono', monospace;
   font-size: 0.65rem;
-  color: var(--muted);
-  margin-top: 0.5rem;
-  letter-spacing: 1px;
-}
-.edu-side {
-  background: var(--bg);
-  padding: 3rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.edu-detail-item { padding: 1rem 0; border-bottom: 1px solid var(--border); }
-.edu-detail-item:first-child { padding-top: 0; }
-.edu-detail-label {
-  font-family: 'DM Mono', monospace;
-  font-size: 0.58rem;
-  color: var(--muted);
-  letter-spacing: 3px;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.5rem;
   text-transform: uppercase;
-  margin-bottom: 0.3rem;
 }
-.edu-detail-val {
-  font-family: 'Outfit', sans-serif;
-  font-size: 0.92rem;
-  color: var(--text);
-  font-weight: 400;
+.edu-location {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 0.6rem;
+}
+.edu-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1.25rem;
+}
+.edu-result-label {
+  color: var(--muted);
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+}
+.edu-result-value {
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 500;
 }
 
 /* ── CONTACT ── */
@@ -723,14 +741,66 @@ footer.footer-simple {
   margin: 0 auto;
   text-align: center;
 }
-.hero-photo {
+.site-nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.site-nav-name {
+  color: var(--white);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 1.25rem;
+}
+.site-nav-links a {
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+.site-nav-links a:hover,
+.site-nav-links a:focus-visible { color: var(--accent); }
+.hero-eyebrow {
+  color: var(--accent);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+.hero-photo-frame {
   width: min(70vw, 280px);
   height: min(70vw, 280px);
-  border-radius: 200px;
-  object-fit: cover;
   border: 2px solid var(--border);
+  border-radius: 50%;
   box-shadow: 0 24px 80px rgba(201,169,110,0.12);
-  transition: transform 0.3s, box-shadow 0.3s;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+.hero-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  transform: scale(1.85);
+  transform-origin: 50% 47%;
 }
 .hero-header-info h1 {
   font-family: 'Cormorant Garamond', serif;
@@ -753,6 +823,77 @@ footer.footer-simple {
   font-style: normal;
   font-weight: 600;
 }
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.hero-actions a {
+  border: 1px solid var(--border2);
+  color: var(--text);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 1px;
+  padding: 0.65rem 1rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+.hero-actions a:first-child {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+.hero-actions a:hover,
+.hero-actions a:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.hero-actions a:first-child:hover,
+.hero-actions a:first-child:focus-visible {
+  background: var(--accent2);
+  border-color: var(--accent2);
+  color: var(--bg);
+}
+.publication-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 2rem;
+}
+.publication-venue {
+  color: var(--accent);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+.publication-title {
+  color: var(--white);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  line-height: 1.35;
+  margin-bottom: 0.75rem;
+}
+.publication-copy,
+.publication-meta {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+.publication-meta { margin-top: 0.75rem; }
+.publication-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+.publication-link:hover,
+.publication-link:focus-visible { color: var(--accent2); }
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
 
 /* ── FADE IN ANIMATION ── */
 @keyframes fadeUp {
@@ -768,8 +909,9 @@ footer.footer-simple {
 
 /* ── RESPONSIVE ── */
 @media(max-width:900px){
+  .site-nav{padding:1rem 2rem;}
   .hero-header{flex-direction:column;gap:1.5rem;padding:2rem 2rem 1rem;}
-  .hero-photo{width:min(55vw,220px);height:min(55vw,220px);}
+  .hero-photo-frame{width:min(55vw,220px);height:min(55vw,220px);}
   .hero-header-info h1{font-size:clamp(2.6rem,6vw,3.6rem);}
   .hero-header-info p{font-size:0.95rem;max-width:100%;}
   .hero{grid-template-columns:1fr;padding:4rem 2rem 2rem;gap:3rem;}
@@ -782,20 +924,25 @@ footer.footer-simple {
   .proj-item{grid-template-columns:1fr;}
   .proj-num-col{display:none;}
   .proj-link-col{align-items:flex-start;}
-  .edu-block{grid-template-columns:1fr;}
+  .edu-entry{grid-template-columns:1fr;gap:0.75rem;padding:1.75rem;}
   .contact-grid{grid-template-columns:1fr;}
   footer{padding:2rem;}
 }
 @media(max-width:600px){
-  .hero-photo{width:min(70vw,180px);height:min(70vw,180px);}
+  .site-nav{align-items:flex-start;flex-direction:column;padding:1rem 1.5rem;}
+  .site-nav-links{justify-content:flex-start;gap:0.8rem 1rem;}
+  .site-nav-links a{font-size:0.58rem;}
+  .hero-photo-frame{width:min(70vw,180px);height:min(70vw,180px);}
   .hero-header{padding:1.5rem 1.5rem 1rem;}
   .hero-header-info h1{font-size:2.4rem;}
   .hero-header-info p{font-size:0.95rem;line-height:1.7;}
+  .hero-eyebrow{font-size:0.58rem;letter-spacing:1.5px;}
+  .hero-actions a{font-size:0.58rem;}
   .section{padding:3rem 1.5rem;}
   .skills-grid{grid-template-columns:1fr;}
   .proj-item{grid-template-columns:1fr;}
   .exp-item{grid-template-columns:1fr;}
-  .edu-block{grid-template-columns:1fr;}
+  .edu-entry{padding:1.25rem;}
   .contact-grid{grid-template-columns:1fr;}
   footer{padding:1.5rem;}
 }
@@ -808,108 +955,35 @@ footer.footer-simple {
   .hero-header{padding:1.2rem 1rem 1rem;}
 }
 
-.popup-overlay {
-  position: fixed;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  padding: 2rem;
-}
-
-.popup-overlay[hidden] {
-  display: none !important;
-}
-
-.popup-modal {
-  width: min(420px, 100%);
-  background: rgba(22, 22, 29, 1);
-  padding: 2rem;
-  text-align: center;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
-}
-
-.popup-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(1.8rem, 2.5vw, 2.2rem);
-  color: var(--white);
-  margin-bottom: 1rem;
-}
-
-.popup-text {
-  font-family: 'Outfit', sans-serif;
-  font-size: 1rem;
-  color: var(--muted);
-  line-height: 1.8;
-  margin-bottom: 1.8rem;
-}
-
-.popup-btn {
-  padding: 0.85rem 1.8rem;
-  background: #bc1b1b !important;
-  color: var(--bg);
-  font-family: 'DM Mono', monospace;
-  font-size: 0.8rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  border: none;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.popup-btn:hover { background: var(--accent2); transform: translateY(-2px); }
 </style>
 </head>
 <body>
-<div id="claude-popup" class="popup-overlay" hidden>
-  <div class="popup-modal">
-    <div class="popup-title">Hi there!</div>
-    <p class="popup-text">Created by Claude AI. Nothing code in hand.</p>
-    <button id="claude-popup-ok" class="popup-btn" type="button">OK</button>
+<nav class="site-nav" aria-label="Main navigation">
+  <a class="site-nav-name" href="#top">Md Imranul Haque</a>
+  <div class="site-nav-links">
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <!-- Temporarily hidden until the publication is ready to feature. -->
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
   </div>
-</div>
-<script>
-window.addEventListener('DOMContentLoaded', () => {
-  const countKey = 'claudePopupClickCount';
-  const resetKey = 'claudePopupResetTime';
-  const ONE_DAY_MS = 24 * 60 * 60 * 1000;
-  const now = Date.now();
-
-  let resetTime = Number(localStorage.getItem(resetKey) || '0');
-  if (!resetTime || now >= resetTime) {
-    localStorage.setItem(countKey, '0');
-    resetTime = now + ONE_DAY_MS;
-    localStorage.setItem(resetKey, String(resetTime));
-  }
-
-  let clickCount = Number(localStorage.getItem(countKey) || '0');
-  const overlay = document.getElementById('claude-popup');
-  const okButton = document.getElementById('claude-popup-ok');
-
-  if (clickCount < 3) {
-    overlay.hidden = false;
-  }
-
-  okButton.addEventListener('click', () => {
-    overlay.hidden = true;
-    if (clickCount < 3) {
-      clickCount += 1;
-      localStorage.setItem(countKey, String(clickCount));
-    }
-  });
-});
-</script>
+</nav>
 
 <!-- HERO HEADER -->
-<div class="hero-header">
-  <img src="imran.jpg" alt="Md Imranul Haque" class="hero-photo">
-  <div class="hero-header-info">
-    <h1>Md Imranul Haque</h1>
-    <p>Junior Software Engineer, Who building enterprise-grade systems with <em>.NET, Angular, and Clean Architecture</em> — currently at Wafi Solutions, Dhaka.</p>
+<header class="hero-header" id="top">
+  <div class="hero-photo-frame">
+    <img src="imran.jpg" alt="Portrait of Md Imranul Haque" class="hero-photo">
   </div>
-</div>
+  <div class="hero-header-info">
+    <div class="hero-eyebrow">Software Engineer — AI Security Researcher</div>
+    <h1>Md Imranul Haque</h1>
+    <p>I build reliable full-stack and AI-powered applications, from backend architecture and APIs to polished user experiences. My work spans <em>.NET, Angular, React, and applied AI</em>.</p>
+    <div class="hero-actions">
+      <a href="#experience">Explore my work</a>
+      <a href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
 
 <!-- SKILLS -->
 <section id="skills">
@@ -922,27 +996,30 @@ window.addEventListener('DOMContentLoaded', () => {
       <div class="skill-item">
         <div class="skill-cat">Languages</div>
         <div class="skill-name">
-          <span>C++</span> &nbsp;·&nbsp; <span>C#</span> &nbsp;·&nbsp; <span>JavaScript</span>
+          <span>C++</span> &nbsp;·&nbsp; <span>C#</span> &nbsp;·&nbsp; <span>JavaScript</span><br/>
+          <span>TypeScript</span>
         </div>
       </div>
       <div class="skill-item">
         <div class="skill-cat">Frontend</div>
         <div class="skill-name">
-          <span>React</span> &nbsp;·&nbsp; <span>Redux</span><br/>
-          <span>Angular</span> &nbsp;·&nbsp; <span>Tailwind CSS</span>
+          <span>React</span> &nbsp;·&nbsp; <span>Next.js</span><br/>
+          <span>Redux Toolkit</span> &nbsp;·&nbsp; <span>Angular</span><br/>
+          <span>Tailwind CSS</span>
         </div>
       </div>
       <div class="skill-item">
         <div class="skill-cat">Backend</div>
         <div class="skill-name">
-          <span>ASP.NET Core</span> &nbsp;·&nbsp; <span>Node.js</span><br/>
-          <span>Express</span> &nbsp;·&nbsp; <span>EF Core</span>
+          <span>ASP.NET Core</span> &nbsp;·&nbsp; <span>ABP Framework</span><br/>
+          <span>EF Core</span> &nbsp;·&nbsp; <span>Node.js</span><br/>
+          <span>Express.js</span> &nbsp;·&nbsp; <span>REST APIs</span>
         </div>
       </div>
       <div class="skill-item">
         <div class="skill-cat">Databases</div>
         <div class="skill-name">
-          <span>SQL</span> &nbsp;·&nbsp; <span>PostgreSQL</span><br/>
+          <span>PostgreSQL</span><br/>
           <span>MongoDB</span>
         </div>
       </div>
@@ -950,14 +1027,16 @@ window.addEventListener('DOMContentLoaded', () => {
         <div class="skill-cat">Architecture</div>
         <div class="skill-name">
           <span>Clean Architecture</span><br/>
-          <span>Domain-Driven Design</span> &nbsp;·&nbsp; <span>ABP Framework</span>
+          <span>Domain-Driven Design</span> &nbsp;·&nbsp; <span>RBAC</span>
         </div>
       </div>
       <div class="skill-item">
-        <div class="skill-cat">DevOps &amp; Observability</div>
+        <div class="skill-cat">AI, DevOps &amp; Tools</div>
         <div class="skill-name">
-          <span>Docker</span> &nbsp;·&nbsp; <span>Grafana-Prometheus</span><br/>
-          <span>CI/CD</span> &nbsp;·&nbsp; <span>Postman</span>
+          <span>Semantic Kernel</span> &nbsp;·&nbsp; <span>OpenAI API</span><br/>
+          <span>RAG</span> &nbsp;·&nbsp; <span>Docker Compose</span><br/>
+          <span>Grafana</span> &nbsp;·&nbsp; <span>Prometheus</span><br/>
+          <span>Loki</span> &nbsp;·&nbsp; <span>Git</span>
         </div>
       </div>
     </div>
@@ -973,36 +1052,31 @@ window.addEventListener('DOMContentLoaded', () => {
     </div>
     <div class="exp-item">
       <div class="exp-left">
-        <div class="exp-period">Nov 2025 — Present</div>
-        <div class="exp-badge">Active</div>
+        <div class="exp-period">Dec 2025 — Jul 2026</div>
+        <div class="exp-badge">8 months</div>
       </div>
       <div class="exp-right">
         <div class="exp-company">Wafi Solutions</div>
-        <div class="exp-title-role">Junior Software Engineer</div>
+        <div class="exp-title-role">Junior Software Engineer · Mohakhali DOHS, Dhaka</div>
         <ul class="exp-bullets">
-          <li>Learned and implemented Clean Architecture and Domain-Driven Design across production enterprise systems.</li>
-          <li>Contributed to multiple enterprise projects built with ABP Framework, .NET, and Angular.</li>
-          <li>Developed backend services using ASP.NET Core Web API and Minimal APIs.</li>
-          <li>Managed data access, migrations, and relational database design with EF Core.</li>
-          <li>Built Angular frontends and integrated APIs via ABP-generated proxy layers.</li>
-          <li>Set up Docker containers and implemented observability with Grafana, Prometheus, and Loki.</li>
+          <li>Delivered end-to-end features across C#, ASP.NET Core, ABP Framework, EF Core, PostgreSQL, and Angular—from requirements and database design through APIs, frontend integration, and production support.</li>
+          <li>Built the nTouch PMS AI Assistant for natural-language analytics, plus an AI Token Management Module for allocation, usage tracking, and profitability dashboards.</li>
+          <li>Developed AI-powered management assistants for Khaas Food ERP using Semantic Kernel and the OpenAI API.</li>
+          <li>Extended the Wafi SaaS ERP for multi-publisher operations and large-scale book/catalog management, delivering sales and purchase returns, payroll, leave management, journal vouchers, customer management, and notifications.</li>
         </ul>
       </div>
     </div>
     <div class="exp-item">
       <div class="exp-left">
-        <div class="exp-period">Nov 2024 — Jan 2025</div>
+        <div class="exp-period">Nov 2024 — Dec 2024</div>
         <div class="exp-badge">Remote</div>
       </div>
       <div class="exp-right">
         <div class="exp-company">RedTilt Solutions Ltd</div>
-        <div class="exp-title-role">Junior Developer</div>
+        <div class="exp-title-role">Junior Developer · Remote, London Area, UK</div>
         <ul class="exp-bullets">
-          <li>Developed full-stack features for enterprise applications using React and Node.js.</li>
-          <li>Built and maintained RESTful APIs with Express.js and MongoDB integration.</li>
-          <li>Implemented Redux state management for complex React applications.</li>
-          <li>Collaborated with cross-functional teams in a remote environment across UK and international timezones.</li>
-          <li>Debugged and optimized frontend performance, improving load times and user experience.</li>
+          <li>Built responsive web applications with React, Redux, and Tailwind CSS, creating reusable components and managing application state.</li>
+          <li>Developed Node.js services and REST APIs with MongoDB, and used Git to manage changes and debug issues.</li>
         </ul>
       </div>
     </div>
@@ -1072,7 +1146,27 @@ window.addEventListener('DOMContentLoaded', () => {
       <div class="proj-item">
         <div class="proj-num-col">01</div>
         <div class="proj-body">
-          <div class="proj-title">Bus Ticket Reservation System</div>
+          <div class="proj-title">Assignment &amp; Submission Management System <span class="proj-year">2026</span></div>
+          <p class="proj-desc">A role-based academic platform for administrators, teachers, and students. The layered backend uses Clean Architecture and DDD, with JWT and refresh-token authentication, role-based authorization, and an RBAC test suite. Features include assignment creation and grading, deadline tracking, in-app notifications, and file uploads. Deployed on Netlify, Render, and Neon.</p>
+          <div class="proj-stack">
+            <span class="proj-tag-item">ASP.NET Core</span>
+            <span class="proj-tag-item">Next.js</span>
+            <span class="proj-tag-item">React</span>
+            <span class="proj-tag-item">PostgreSQL</span>
+            <span class="proj-tag-item">xUnit</span>
+            <span class="proj-tag-item">Clean Architecture</span>
+          </div>
+        </div>
+        <div class="proj-link-col">
+          <a class="proj-link" href="https://ams-platform.netlify.app" target="_blank" rel="noopener noreferrer">Live site</a>
+          <a class="proj-link" href="https://github.com/Imran-2022/AMS" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-num-col">02</div>
+        <div class="proj-body">
+          <div class="proj-title">Bus Ticket Reservation System <span class="proj-year">2025</span></div>
           <p class="proj-desc">A full-stack bus reservation platform built with .NET 9, Angular, EF Core, and PostgreSQL, following Clean Architecture and Domain-Driven Design principles. Features transaction-safe seat booking, dynamic seat plan rendering, bus search, and end-to-end frontend-backend integration with unit test coverage.</p>
           <div class="proj-stack">
             <span class="proj-tag-item">.NET 9</span>
@@ -1084,48 +1178,70 @@ window.addEventListener('DOMContentLoaded', () => {
           </div>
         </div>
         <div class="proj-link-col">
-          <a class="proj-link" href="https://github.com/Imran-2022/BT-System" target="_blank">GitHub</a>
-        </div>
-      </div>
-
-      <div class="proj-item">
-        <div class="proj-num-col">02</div>
-        <div class="proj-body">
-          <div class="proj-title">Tutor-Match</div>
-          <p class="proj-desc">A full-stack tuition management platform built with React and Django REST Framework. I implemented application tracking, tutor profile management, account verification, advanced filtering, and complete frontend-backend integration.</p>
-          <div class="proj-stack">
-            <span class="proj-tag-item">React</span>
-            <span class="proj-tag-item">Django REST</span>
-            <span class="proj-tag-item">Python</span>
-          </div>
-        </div>
-        <div class="proj-link-col">
-          <a class="proj-link" href="#" target="_blank">Live View</a>
+          <a class="proj-link" href="https://github.com/Imran-2022/BT-System" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
 
       <div class="proj-item">
         <div class="proj-num-col">03</div>
         <div class="proj-body">
-          <div class="proj-title">Team Management Platform</div>
-          <p class="proj-desc">A full-stack MERN team management application featuring authentication, role-based access control, team and task management, project tracking, search, and real-time progress updates using RTK Query.</p>
+          <div class="proj-title">Tutor-Match <span class="proj-year">2024</span></div>
+          <p class="proj-desc">A full-stack tuition management platform built with React and Django REST Framework. Includes application tracking, tutor profile management, account verification, advanced filtering, and frontend-backend integration.</p>
           <div class="proj-stack">
             <span class="proj-tag-item">React</span>
-            <span class="proj-tag-item">Redux</span>
+            <span class="proj-tag-item">Django REST Framework</span>
+            <span class="proj-tag-item">Python</span>
+          </div>
+        </div>
+        <div class="proj-link-col">
+          <a class="proj-link" href="https://imran-2022.github.io/imran/#" target="_blank" rel="noopener noreferrer">Live site</a>
+          <a class="proj-link" href="https://github.com/Imran-2022/EduConnect" target="_blank" rel="noopener noreferrer">Frontend</a>
+          <a class="proj-link" href="https://github.com/Imran-2022/EduConnectBackend" target="_blank" rel="noopener noreferrer">Backend</a>
+        </div>
+      </div>
+
+      <div class="proj-item">
+        <div class="proj-num-col">04</div>
+        <div class="proj-body">
+          <div class="proj-title">Team Management Platform <span class="proj-year">2023</span></div>
+          <p class="proj-desc">A full-stack collaboration platform with authentication, role-based access, team and project tracking, task management, search, and real-time progress updates.</p>
+          <div class="proj-stack">
+            <span class="proj-tag-item">React</span>
+            <span class="proj-tag-item">Redux Toolkit</span>
             <span class="proj-tag-item">RTK Query</span>
+            <span class="proj-tag-item">Tailwind CSS</span>
             <span class="proj-tag-item">Node.js</span>
             <span class="proj-tag-item">Express</span>
             <span class="proj-tag-item">MongoDB</span>
           </div>
         </div>
         <div class="proj-link-col">
-          <a class="proj-link" href="#" target="_blank">Live View</a>
+          <a class="proj-link" href="https://team-management-application.netlify.app" target="_blank" rel="noopener noreferrer">Live site</a>
+          <a class="proj-link" href="https://github.com/Imran-2022/team-management-application-F" target="_blank" rel="noopener noreferrer">Frontend</a>
+          <a class="proj-link" href="https://github.com/Imran-2022/team-management-application-B" target="_blank" rel="noopener noreferrer">Backend</a>
         </div>
       </div>
 
     </div>
   </div>
 </section>
+
+<!-- Temporarily hidden publication section.
+<section id="publication">
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Research <em>&amp; Publication</em></h2>
+    </div>
+    <article class="publication-card">
+      <div class="publication-venue">IEEE QPAIN 2026</div>
+      <h3 class="publication-title">Specialist Doctor Recommendation from Symptom Description Using BERT-Based Transformer Model</h3>
+      <p class="publication-copy">A BioBERT-based specialist recommendation framework evaluated on the MedSymp-Bench dataset of 18,000 cases, achieving 97.41% accuracy.</p>
+      <p class="publication-meta">DOI: <a class="publication-link" href="https://doi.org/10.1109/QPAIN69676.2026.11545616" target="_blank" rel="noopener noreferrer">10.1109/QPAIN69676.2026.11545616</a></p>
+    </article>
+  </div>
+</section>
+-->
 
 <!-- EDUCATION -->
 <section id="education">
@@ -1135,36 +1251,53 @@ window.addEventListener('DOMContentLoaded', () => {
       <h2 class="section-title">Education</h2>
     </div>
     <div class="edu-block">
-      <div class="edu-main">
-        <div class="edu-uni">Hajee Mohammad Danesh Science and Technology University</div>
-        <div class="edu-cgpa-label">CGPA</div>
-        <div class="edu-cgpa">3.262</div>
-        <div class="edu-graph">
-          <img src="result-graph.png" alt="Semester performance graph">
+      <article class="edu-entry">
+        <div>
+          <div class="edu-entry-period">Expected start · 2030</div>
+          <div class="edu-entry-status">Planned</div>
         </div>
-      </div>
-      <div class="edu-side">
-        <div class="edu-detail-item">
-          <div class="edu-detail-label">Duration</div>
-          <div class="edu-detail-val">2020 — 2025</div>
+        <div>
+          <h3 class="edu-uni">Ph.D. (Planned)</h3>
+          <div class="edu-degree">Intended doctoral research</div>
+          <div class="edu-research-focus">
+            <h4>Research Focus</h4>
+            <p>Artificial Intelligence Security — exploring the security, robustness, and trustworthiness of intelligent systems.</p>
+          </div>
+          <div class="edu-research-interests">
+            <div class="edu-research-label">Research Interests</div>
+            <p>Adversarial Machine Learning · AI Model Security · Trustworthy AI · Privacy-Preserving AI</p>
+          </div>
         </div>
-        <div class="edu-detail-item">
-          <div class="edu-detail-label">Degree</div>
-          <div class="edu-detail-val">Bachelor of Science</div>
+      </article>
+      <article class="edu-entry">
+        <div>
+          <div class="edu-entry-period">2026 — Present</div>
+          <div class="edu-entry-status">In progress</div>
         </div>
-        <div class="edu-detail-item">
-          <div class="edu-detail-label">Major</div>
-          <div class="edu-detail-val">Computer Science &amp; Engineering</div>
+        <div>
+          <h3 class="edu-uni">Bangladesh University of Engineering and Technology (BUET)</h3>
+          <div class="edu-degree">M.Sc. in Information Security</div>
+          <div class="edu-location">Dhaka, Bangladesh</div>
         </div>
-        <div class="edu-detail-item">
-          <div class="edu-detail-label">Final Year Average Performance</div>
-          <div class="edu-detail-val">3.74 — Top of personal trajectory</div>
+      </article>
+      <article class="edu-entry">
+        <div class="edu-entry-period">2020 — 2025</div>
+        <div>
+          <h3 class="edu-uni">Hajee Mohammad Danesh Science and Technology University</h3>
+          <div class="edu-degree">B.Sc. in Computer Science &amp; Engineering</div>
+          <div class="edu-location">Dinajpur, Bangladesh</div>
+          <div class="edu-results">
+            <div>
+              <span class="edu-result-label">CGPA</span>
+              <span class="edu-result-value">3.262 / 4.00</span>
+            </div>
+            <div>
+              <span class="edu-result-label">Final-year average</span>
+              <span class="edu-result-value">3.74</span>
+            </div>
+          </div>
         </div>
-        <div class="edu-detail-item" style="border:none;">
-          <div class="edu-detail-label">University</div>
-          <div class="edu-detail-val">HSTU, Dinajpur</div>
-        </div>
-      </div>
+      </article>
     </div>
   </div>
 </section>
@@ -1189,14 +1322,14 @@ window.addEventListener('DOMContentLoaded', () => {
           </div>
           <span class="cl-arrow">→</span>
         </a>
-        <a class="contact-link" href="https://www.linkedin.com/in/md-imranul-haque/" target="_blank">
+        <a class="contact-link" href="https://www.linkedin.com/in/md-imranul-haque/" target="_blank" rel="noopener noreferrer">
           <div>
             <div class="cl-label">LinkedIn</div>
             <div class="cl-val">md-imranul-haque</div>
           </div>
           <span class="cl-arrow">→</span>
         </a>
-        <a class="contact-link" href="https://github.com/Imran-2022" target="_blank">
+        <a class="contact-link" href="https://github.com/Imran-2022" target="_blank" rel="noopener noreferrer">
           <div>
             <div class="cl-label">GitHub</div>
             <div class="cl-val">Imran-2022</div>
@@ -1207,6 +1340,11 @@ window.addEventListener('DOMContentLoaded', () => {
     </div>
   </div>
 </section>
+
+<footer class="footer-simple">
+  <span class="footer-name">Md Imranul Haque · Dhaka, Bangladesh</span>
+  <span class="footer-note">Software Engineer — AI Security Researcher</span>
+</footer>
 
 <script>
 /* Intersection observer fade-in for sections */
@@ -1219,7 +1357,7 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.1 });
 
-document.querySelectorAll('.skill-item, .cp-card, .proj-item, .exp-item, .edu-main, .edu-side, .contact-left, .contact-right').forEach(el => {
+document.querySelectorAll('.skill-item, .cp-card, .proj-item, .exp-item, .edu-entry, .contact-left, .contact-right').forEach(el => {
   el.style.opacity = '0';
   el.style.transform = 'translateY(20px)';
   el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
